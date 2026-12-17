@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="description" content="Save the date for Akshay and Amrita's wedding in New Delhi, India."/>
-<meta property="og:title" content="Akshay & Amrita — Save the Date"/>
-<meta property="og:description" content="31 January 2027 · New Delhi, India"/>
+<meta name="description" content="Wedding invitation for Akshay and Amrita in New Delhi, India — 31 January 2027 at Allure Rakesh Farms, Chattarpur."/>
+<meta property="og:title" content="Akshay & Amrita — Wedding Invitation"/>
+<meta property="og:description" content="31 January 2027 · Allure Rakesh Farms, Chattarpur, New Delhi · 4:00 PM Ghurchari · 7:00 PM Pheras"/>
 <meta property="og:type" content="website"/>
 <meta name="theme-color" content="#f8efe9"/>
-<title>Akshay & Amrita — Save the Date · 31 January 2027</title>
+<title>Akshay & Amrita — Wedding Invitation · 31 January 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Fraunces:opsz,wght,SOFT@9..144,300..600,35..100&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet"/>
@@ -513,11 +513,34 @@ body.is-ready .hero-animate{
 .ritual-subtitle{
   display:block;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--vermilion);
 }
+.ritual-meta-row{
+  display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 .85rem;
+}
 .ritual-date{
-  display:inline-flex;align-items:center;min-height:28px;padding:.32rem .72rem;margin:0 0 .85rem;
+  display:inline-flex;align-items:center;min-height:28px;padding:.32rem .72rem;margin:0;
   border-radius:999px;border:1px solid rgba(199,154,99,.26);background:rgba(255,251,247,.82);
   color:var(--vermilion);font-size:.57rem;letter-spacing:.18em;text-transform:uppercase;
 }
+.ritual-venue-pill{
+  display:inline-flex;align-items:center;min-height:28px;padding:.32rem .72rem;
+  border-radius:999px;border:1px solid rgba(127,146,119,.3);background:rgba(255,251,247,.82);
+  color:var(--mehendi);font-size:.57rem;letter-spacing:.16em;text-transform:uppercase;
+  text-decoration:none;transition:border-color .2s var(--ease-smooth),background .2s var(--ease-smooth);
+}
+a.ritual-venue-pill:hover{
+  border-color:rgba(127,146,119,.6);background:rgba(255,253,249,.98);
+}
+.ritual-schedule-list{
+  display:grid;gap:.35rem;
+}
+.ritual-schedule-item{
+  display:flex;align-items:baseline;justify-content:space-between;gap:.75rem;
+  font-size:.79rem;color:var(--muted);line-height:1.55;
+}
+.ritual-schedule-time{
+  font-weight:600;color:var(--ink);letter-spacing:.04em;white-space:nowrap;
+}
+#traditions .ritual-card > .ritual-date{margin:0 0 .85rem}
 .ritual-copy-block{
   padding:.88rem .92rem;border-radius:10px;background:rgba(255,251,247,.72);border:1px solid rgba(199,154,99,.16);
 }
@@ -1095,7 +1118,7 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
     letter-spacing:.17em;
     line-height:1.7;
   }
-  #hero .hero-venue + .hero-venue{
+  #hero .hero-note{
     max-width:16rem;
     letter-spacing:.12em;
   }
@@ -1446,8 +1469,8 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
   </svg>
   <style>@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}</style>
 
-  <p class="hero-eyebrow hero-animate" style="--hero-delay:.16s">Save the Date</p>
-      <p class="wedding-kicker hero-animate" style="--hero-delay:.08s">We’re getting married</p>
+  <p class="hero-eyebrow hero-animate" style="--hero-delay:.16s">Wedding Invitation</p>
+      <p class="wedding-kicker hero-animate" style="--hero-delay:.08s">You’re invited</p>
 
   <h1 class="hero-names hero-animate" style="--hero-delay:.24s">
     <em>Akshay</em>
@@ -1504,12 +1527,13 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
   </div>
 
   <p class="hero-date hero-animate" style="--hero-delay:.4s">31st January · 2027</p>
-  <p class="hero-venue hero-animate" id="wedding-location" style="--hero-delay:.48s">New Delhi, India</p>
-  <p class="hero-venue hero-animate" style="--hero-delay:.56s">Our everyday is in Toronto, but our hearts are throwing the party in Delhi.</p>
+  <p class="hero-venue hero-animate" id="wedding-location" style="--hero-delay:.48s">Allure Rakesh Farms · Chattarpur, New Delhi</p>
+  <p class="hero-venue hero-animate" style="--hero-delay:.52s">4:00 PM Ghurchari &nbsp;·&nbsp; 7:00 PM Pheras</p>
+  <p class="hero-venue hero-note hero-animate" style="--hero-delay:.56s">Our everyday is in Toronto, but our hearts are throwing the party in Delhi.</p>
   <div class="hero-rule hero-animate" style="--hero-delay:.62s"></div>
   <div class="hero-actions hero-animate" style="--hero-delay:.7s" aria-label="Wedding actions">
-    <button class="action-btn primary" id="calendar-btn" type="button">Save the date</button>
-    <a class="action-btn" id="map-btn" href="https://www.google.com/maps/search/?api=1&query=New%20Delhi%20India" target="_blank" rel="noopener">Open map</a>
+    <button class="action-btn primary" id="calendar-btn" type="button">Add to calendar</button>
+    <a class="action-btn" id="map-btn" href="https://www.google.com/maps/search/?api=1&query=Alllure%20by%20Raakesh%20Farms%20Chattarpur%20New%20Delhi%20India" target="_blank" rel="noopener">Open map</a>
     <a class="action-btn" href="#rsvp">RSVP</a>
   </div>
   <p class="action-status" id="action-status" role="status" aria-live="polite"></p>
@@ -1625,7 +1649,10 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
             <span class="ritual-subtitle">The official beginning and the biggest pre-wedding celebration</span>
           </div>
         </div>
-        <p class="ritual-date">26 January 2027</p>
+        <div class="ritual-meta-row">
+          <p class="ritual-date">26 January 2027</p>
+          <a class="ritual-venue-pill" href="https://www.google.com/maps/search/?api=1&query=Casa%20Royale%20Banquet%20New%20Delhi%20India" target="_blank" rel="noopener">Casa Royale · New Delhi</a>
+        </div>
         <div class="ritual-copy-block">
           <strong>What happens</strong>
           <p class="ritual-copy">The evening begins with the engagement ceremony, which marks the formal beginning of the couple's journey together. After that, the celebration opens into the sangeet: music, dancing, family performances, speeches, and a lot of energy in one room.</p>
@@ -1711,7 +1738,17 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
             <span class="ritual-subtitle">The sacred heart of the celebrations</span>
           </div>
         </div>
-        <p class="ritual-date">31 January 2027</p>
+        <div class="ritual-meta-row">
+          <p class="ritual-date">31 January 2027</p>
+          <a class="ritual-venue-pill" href="https://www.google.com/maps/search/?api=1&query=Alllure%20by%20Raakesh%20Farms%20Chattarpur%20New%20Delhi%20India" target="_blank" rel="noopener">Allure Rakesh Farms · Chattarpur, New Delhi</a>
+        </div>
+        <div class="ritual-copy-block">
+          <strong>Schedule</strong>
+          <div class="ritual-schedule-list">
+            <div class="ritual-schedule-item"><span>Ghurchari</span><span class="ritual-schedule-time">4:00 PM</span></div>
+            <div class="ritual-schedule-item"><span>Pheras</span><span class="ritual-schedule-time">7:00 PM</span></div>
+          </div>
+        </div>
         <div class="ritual-copy-block">
           <strong>What happens</strong>
           <p class="ritual-copy">The ceremony includes sacred rituals, prayers, vows, and symbolic moments that formally mark the marriage itself. It is often guided by family tradition and can include several meaningful steps that unfold over the course of the ceremony.</p>
@@ -2235,7 +2272,7 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
 
 <footer>
   <span class="footer-tagline">See you in Delhi.</span>
-  <small id="footer-event-details">Akshay &amp; Amrita &nbsp;·&nbsp; 31 January &nbsp;·&nbsp; New Delhi, India</small>
+  <small id="footer-event-details">Akshay &amp; Amrita &nbsp;·&nbsp; 31 January 2027 &nbsp;·&nbsp; Allure Rakesh Farms, Chattarpur, New Delhi</small>
 </footer>
 
 </div><!-- /page -->
@@ -2407,13 +2444,13 @@ window.addEventListener('hashchange',()=>syncHashScroll(window.location.hash));
 // Display location appears on the page; calendarLocation/mapQuery power the invite and map.
 const eventDetails={
   title:'Akshay & Amrita Wedding',
-  location:'New Delhi, India',
-  calendarLocation:'Chattarpur Central by FNP Venues, New Delhi, India',
+  location:'Allure Rakesh Farms · Chattarpur, New Delhi',
+  calendarLocation:'Alllure by Raakesh Farms, Chattarpur Mandir Road, Satbari, New Delhi, India',
   shortLocation:'Delhi',
-  mapQuery:'Chattarpur Central by FNP Venues New Delhi India',
-  start:new Date('2027-01-31T17:00:00+05:30'),
+  mapQuery:'Alllure by Raakesh Farms Chattarpur New Delhi India',
+  start:new Date('2027-01-31T16:00:00+05:30'),
   end:new Date('2027-02-01T00:00:00+05:30'),
-  description:"Akshay and Amrita are getting married at Chattarpur Central by FNP Venues in New Delhi, India. We'd love to celebrate with you."
+  description:"You're invited to celebrate Akshay and Amrita's wedding at Allure Rakesh Farms, Chattarpur, New Delhi. Ghurchari at 4:00 PM, followed by Pheras at 7:00 PM."
 };
 
 const heroLocation=document.getElementById('wedding-location');
@@ -2423,7 +2460,7 @@ const mapButton=document.getElementById('map-btn');
 if(mapButton)mapButton.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(eventDetails.mapQuery);
 
 const footerEventDetails=document.getElementById('footer-event-details');
-if(footerEventDetails)footerEventDetails.textContent='Akshay & Amrita · 31 January · '+eventDetails.location;
+if(footerEventDetails)footerEventDetails.textContent='Akshay & Amrita · 31 January 2027 · '+eventDetails.location;
 
 function setStatus(message){
   const status=document.getElementById('action-status');
@@ -2454,9 +2491,9 @@ document.getElementById('calendar-btn').addEventListener('click',()=>{
   const ics=[
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Akshay Amrita Save The Date//EN',
+    'PRODID:-//Akshay Amrita Wedding Invitation//EN',
     'BEGIN:VEVENT',
-    `UID:akshay-amrita-${fmt(eventDetails.start)}@save-the-date`,
+    `UID:akshay-amrita-${fmt(eventDetails.start)}@wedding-invite`,
     `DTSTAMP:${fmt(new Date())}`,
     `DTSTART:${fmt(eventDetails.start)}`,
     `DTEND:${fmt(eventDetails.end)}`,
@@ -2475,7 +2512,7 @@ document.getElementById('calendar-btn').addEventListener('click',()=>{
   a.click();
   a.remove();
   URL.revokeObjectURL(url);
-  setStatus('Saved. The calendar invite was downloaded.');
+  setStatus('Added. The calendar invite was downloaded.');
 });
 
 // ── Scroll reveal
