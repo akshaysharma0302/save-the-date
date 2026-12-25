@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="description" content="Wedding invitation for Akshay and Amrita in New Delhi, India — 31 January 2027 at Allure Rakesh Farms, Chattarpur."/>
-<meta property="og:title" content="Akshay & Amrita — Wedding Invitation"/>
-<meta property="og:description" content="31 January 2027 · Allure Rakesh Farms, Chattarpur, New Delhi · 4:00 PM Ghurchari · 7:00 PM Pheras"/>
+<meta name="description" content="Wedding invitation from Mrs. Neetu & Mr. Ajay Sharma for Akshay weds Amrita on Sunday, 31 January 2027 at Allure Raakesh Farms, Chattarpur, New Delhi."/>
+<meta property="og:title" content="Akshay weds Amrita — Wedding Invitation"/>
+<meta property="og:description" content="Sunday, 31 January 2027 · Allure Raakesh Farms, Chattarpur, New Delhi · 3:00 PM Chooda Ceremony · 4:00 PM Baraat · 6:00 PM Dinner"/>
 <meta property="og:type" content="website"/>
 <meta name="theme-color" content="#f8efe9"/>
-<title>Akshay & Amrita — Wedding Invitation · 31 January 2027</title>
+<title>Akshay weds Amrita — Wedding Invitation · 31 January 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Fraunces:opsz,wght,SOFT@9..144,300..600,35..100&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet"/>
@@ -283,6 +283,10 @@ body.nav-open{overflow:hidden}
 }
 .wedding-kicker::after{background:linear-gradient(90deg,var(--gold),transparent)}
 
+.hero-mantra{
+  font-size:.78rem;letter-spacing:.08em;color:var(--vermilion);margin-bottom:.5rem;
+  text-shadow:0 4px 14px rgba(255,248,242,.88);opacity:1;
+}
 .hero-eyebrow{
   font-family:var(--fs);font-size:.65rem;letter-spacing:.32em;text-transform:uppercase;
   color:var(--vermilion);margin-bottom:1rem;
@@ -446,20 +450,96 @@ body.is-ready .hero-animate{
 .traditions-intro .section-title{margin-top:1rem}
 .traditions-intro .section-copy{margin-top:1rem}
 .guide-hero{
-  max-width:760px;margin:0 auto 1.7rem;text-align:center;
+  max-width:860px;margin:0 auto 2.5rem;text-align:center;
 }
 #about-wedding-intro{scroll-margin-top:0}
-.guide-copy .section-title{
-  margin-top:0;
-  max-width:8.8em;
-  margin-left:auto;
-  margin-right:auto;
+.invite-card{
+  position:relative;padding:2.4rem clamp(1.2rem,4vw,2.8rem);border-radius:14px;
+  border:1px solid rgba(199,154,99,.34);
+  background:linear-gradient(180deg,rgba(255,253,249,.95),rgba(255,248,240,.9));
+  box-shadow:0 24px 54px rgba(122,74,18,.07),inset 0 0 0 6px rgba(255,255,255,.45);
 }
-.guide-copy .section-copy{
-  margin-top:1rem;
-  max-width:40rem;
-  margin-left:auto;
-  margin-right:auto;
+.invite-card::before{
+  content:'';position:absolute;left:1.5rem;right:1.5rem;top:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--vermilion),var(--gold),var(--mehendi),transparent);
+  opacity:.62;
+}
+.invite-shloka{
+  font-size:.82rem;line-height:1.75;color:var(--vermilion);margin-bottom:1.1rem;
+}
+.invite-shloka span{display:block;font-weight:500;letter-spacing:.06em;margin-bottom:.2rem}
+.invite-blessings{
+  font-size:.8rem;color:var(--muted);line-height:1.7;margin-bottom:1.05rem;
+}
+.invite-blessings strong{display:block;color:var(--ink);font-weight:500;margin-top:.15rem}
+.invite-hosts{
+  font-family:var(--editorial);font-size:clamp(1.3rem,2.9vw,1.8rem);font-weight:480;
+  color:var(--ink);line-height:1.25;margin-bottom:.4rem;
+}
+.invite-request{
+  max-width:34rem;margin:0 auto 1.25rem;font-size:.92rem;color:var(--muted);line-height:1.75;
+}
+.invite-couple{
+  font-family:var(--display);font-size:clamp(2.1rem,5vw,3.3rem);font-weight:500;
+  color:var(--ink);line-height:1.05;margin:.25rem 0 .35rem;
+}
+.invite-couple span{
+  font-family:var(--editorial);font-size:.46em;color:var(--rose);font-weight:400;
+  vertical-align:middle;margin:0 .22em;
+}
+.invite-parents{
+  font-size:.82rem;color:var(--muted);letter-spacing:.04em;margin-bottom:1.25rem;
+}
+.invite-date-box{
+  display:inline-flex;flex-direction:column;gap:.28rem;
+  padding:.85rem 1.4rem;border-radius:12px;margin-bottom:1.35rem;
+  border:1px solid rgba(199,154,99,.28);background:rgba(255,251,247,.84);
+}
+.invite-date-box strong{
+  font-family:var(--editorial);font-size:1.08rem;font-weight:500;color:var(--ink);
+}
+.invite-date-box span{
+  font-size:.76rem;color:var(--muted);line-height:1.55;
+}
+.invite-quote{
+  max-width:34rem;margin:0 auto 1.45rem;padding:.95rem 1.2rem;border-radius:10px;
+  border:1px solid rgba(199,154,99,.22);background:rgba(255,244,224,.36);
+  font-family:var(--editorial);font-style:italic;font-size:.95rem;color:var(--ink);line-height:1.65;
+}
+.invite-quote cite{
+  display:block;margin-top:.35rem;font-style:normal;font-family:var(--fs);
+  font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--vermilion);
+}
+.invite-family-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:.9rem;text-align:left;
+  padding-top:1.25rem;border-top:1px solid rgba(199,154,99,.2);
+}
+.invite-family-box{
+  padding:.95rem 1.05rem;border-radius:10px;
+  border:1px solid rgba(199,154,99,.18);background:rgba(255,251,247,.75);
+}
+.invite-family-box h3{
+  font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--mehendi);margin-bottom:.45rem;font-weight:600;
+}
+.invite-family-box p{
+  font-size:.8rem;color:var(--ink);line-height:1.7;
+}
+.invite-phones{
+  display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.55rem;
+}
+.invite-phones a{
+  display:inline-flex;align-items:center;padding:.26rem .62rem;border-radius:999px;
+  border:1px solid rgba(199,154,99,.26);background:rgba(255,253,249,.9);
+  color:var(--vermilion);font-size:.72rem;text-decoration:none;letter-spacing:.03em;
+  transition:border-color .2s var(--ease-smooth),background .2s var(--ease-smooth);
+}
+.invite-phones a:hover{
+  border-color:rgba(157,93,99,.55);background:#fff;
+}
+@media(max-width:700px){
+  .invite-family-grid{grid-template-columns:1fr;text-align:center}
+  .invite-phones{justify-content:center}
 }
 .guide-actions{
   display:flex;gap:.8rem;flex-wrap:wrap;justify-content:center;margin-top:1.35rem;
@@ -492,6 +572,20 @@ body.is-ready .hero-animate{
   background:linear-gradient(180deg,rgba(255,253,247,.92),rgba(255,249,239,.84));
   box-shadow:0 18px 46px rgba(122,74,18,.05);
   position:relative;overflow:hidden;
+}
+.ritual-card.is-featured{
+  grid-column:1/-1;
+}
+.ritual-card.is-featured .ritual-schedule-list.is-horizontal{
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;
+}
+.ritual-card.is-featured .ritual-schedule-list.is-horizontal .ritual-schedule-item{
+  flex-direction:column;align-items:flex-start;gap:.18rem;
+  padding:.55rem .7rem;border-radius:8px;
+  border:1px solid rgba(199,154,99,.18);background:rgba(255,253,250,.85);
+}
+@media(max-width:700px){
+  .ritual-card.is-featured .ritual-schedule-list.is-horizontal{grid-template-columns:1fr}
 }
 .ritual-card::after{
   content:'';position:absolute;left:1.2rem;right:1.2rem;top:0;height:2px;
@@ -1078,7 +1172,11 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
     margin-bottom:.85rem;
   }
   .wedding-kicker::before,.wedding-kicker::after{width:28px}
-  .hero-eyebrow{
+  .hero-mantra{
+  font-size:.78rem;letter-spacing:.08em;color:var(--vermilion);margin-bottom:.5rem;
+  text-shadow:0 4px 14px rgba(255,248,242,.88);opacity:1;
+}
+.hero-eyebrow{
     font-size:.58rem;
     letter-spacing:.26em;
     margin-bottom:.75rem;
@@ -1230,7 +1328,8 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
       </svg>
     </button>
     <nav class="nav-links" id="site-nav-links" aria-label="Main navigation">
-      <a class="nav-link" href="#about-wedding-intro">About the Wedding</a>
+      <a class="nav-link" href="#about-wedding-intro">Invitation</a>
+      <a class="nav-link" href="#traditions-events">Programme</a>
       <a class="nav-link" href="#rsvp">RSVP</a>
     </nav>
   </div>
@@ -1463,12 +1562,13 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
   </svg>
   <style>@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}</style>
 
-  <p class="hero-eyebrow hero-animate" style="--hero-delay:.16s">Wedding Invitation</p>
+  <p class="hero-mantra hero-animate" style="--hero-delay:.04s" lang="hi">|| श्री गणेशाय नमः ||</p>
+  <p class="hero-eyebrow hero-animate" style="--hero-delay:.16s">Wedding Invitation &nbsp;·&nbsp; #akshrita</p>
       <p class="wedding-kicker hero-animate" style="--hero-delay:.08s">You’re invited</p>
 
   <h1 class="hero-names hero-animate" style="--hero-delay:.24s">
     <em>Akshay</em>
-    <span class="hero-amp">&amp;</span>
+    <span class="hero-amp">weds</span>
     <em>Amrita</em>
   </h1>
 
@@ -1520,13 +1620,13 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
     </svg>
   </div>
 
-  <p class="hero-date hero-animate" style="--hero-delay:.4s">31st January · 2027</p>
-  <p class="hero-venue hero-animate" id="wedding-location" style="--hero-delay:.48s">Allure Rakesh Farms · Chattarpur, New Delhi</p>
-  <p class="hero-venue hero-animate" style="--hero-delay:.52s">4:00 PM Ghurchari &nbsp;·&nbsp; 7:00 PM Pheras</p>
+  <p class="hero-date hero-animate" style="--hero-delay:.4s">Sunday, 31st January · 2027</p>
+  <p class="hero-venue hero-animate" id="wedding-location" style="--hero-delay:.48s">Allure Raakesh Farms · Chattarpur, New Delhi</p>
+  <p class="hero-venue hero-animate" style="--hero-delay:.52s">3:00 PM Chooda Ceremony &nbsp;·&nbsp; 4:00 PM Baraat &nbsp;·&nbsp; 6:00 PM Dinner</p>
   <div class="hero-rule hero-animate" style="--hero-delay:.62s"></div>
   <div class="hero-actions hero-animate" style="--hero-delay:.7s" aria-label="Wedding actions">
     <button class="action-btn primary" id="calendar-btn" type="button">Add to calendar</button>
-    <a class="action-btn" id="map-btn" href="https://www.google.com/maps/search/?api=1&query=Alllure%20by%20Raakesh%20Farms%20Chattarpur%20New%20Delhi%20India" target="_blank" rel="noopener">Open map</a>
+    <a class="action-btn" id="map-btn" href="https://www.google.com/maps/search/?api=1&query=Allure%20Raakesh%20Farms%20Main%20Chattarpur%20Road%20Satbadi%20New%20Delhi%20110074" target="_blank" rel="noopener">Open map</a>
     <a class="action-btn" href="#rsvp">RSVP</a>
   </div>
   <p class="action-status" id="action-status" role="status" aria-live="polite"></p>
@@ -1612,18 +1712,59 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
 <section id="traditions">
   <div class="section-shell">
     <div class="guide-hero reveal" id="about-wedding-intro">
-      <div class="guide-copy">
-        <h2 class="section-title">A warm little guide to the celebrations</h2>
-        <p class="section-copy">If Indian weddings are new to you, this page is here to make everything feel easy, joyful, and welcoming. Think of it as a friendly overview of the rituals, the flow of the week, what to wear, and a few helpful notes so you can settle in, celebrate, and enjoy every part of it.</p>
+      <div class="invite-card">
+        <div class="invite-shloka" lang="hi">
+          <span>|| श्री गणेशाय नमः ||</span>
+          वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br/>
+          निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+        </div>
+        <p class="invite-blessings">
+          With the blessings of
+          <strong>Late Smt. Tarawati &amp; Late Shri Babu Lal Sharma</strong>
+        </p>
+        <h2 class="invite-hosts">Mrs. Neetu &amp; Mr. Ajay Sharma</h2>
+        <p class="invite-request">cordially invite you and request the pleasure of your presence to celebrate the wedding of their son</p>
+        <div class="invite-couple">Akshay <span>weds</span> Amrita</div>
+        <p class="invite-parents">(D/o Mrs. Gurdeep &amp; Mr. Rajpreet Singh Manocha)</p>
+        <div class="invite-date-box">
+          <strong>Sunday, 31 January 2027</strong>
+          <span>Allure Raakesh Farms, Main Chattarpur Road, Opp. Mallu Farms, Satbadi, New Delhi - 110074</span>
+        </div>
+        <blockquote class="invite-quote">
+          “My Chachu found his forever, and I found my new favourite person — my Chachi!”
+          <cite>Raaisha</cite>
+        </blockquote>
+        <div class="invite-family-grid">
+          <div class="invite-family-box">
+            <h3>RSVP With Regards</h3>
+            <p>
+              Mrs. Beena &amp; Mr. Manoj Sharma<br/>
+              Mrs. Shipra &amp; Mr. Mohit Sharma<br/>
+              Sonali Sharma | Nikhil Sharma<br/>
+              and all family &amp; friends
+            </p>
+          </div>
+          <div class="invite-family-box">
+            <h3>From · Mrs. Neetu &amp; Mr. Ajay Sharma</h3>
+            <p>We would be honoured to have you join us and bless the couple.</p>
+            <div class="invite-phones">
+              <a href="tel:+919899162238">98991 62238</a>
+              <a href="tel:+919654375510">96543 75510</a>
+              <a href="tel:+919910892520">99108 92520</a>
+              <a href="tel:+919999119164">99991 19164</a>
+            </div>
+          </div>
+        </div>
         <div class="guide-actions">
-          <a class="guide-action" href="#rsvp">Jump to RSVP</a>
+          <a class="guide-action primary" href="#rsvp">Confirm Your Attendance</a>
+          <a class="guide-action" href="#traditions-events">View Programme</a>
         </div>
       </div>
     </div>
 
     <div class="traditions-subhead reveal">
-      <h3 id="traditions-events">The celebrations, one by one</h3>
-      <p class="section-copy">Dates, what to expect, and the meaning behind each function.</p>
+      <h3 id="traditions-events">Programme</h3>
+      <p class="section-copy">Dates, timings, and venues for each celebration.</p>
     </div>
 
     <div class="ritual-grid">
@@ -1638,25 +1779,26 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
             </svg>
           </div>
           <div>
-            <h3 class="ritual-title">Engagement &amp; Sangeet</h3>
-            <span class="ritual-subtitle">The official beginning and the biggest pre-wedding celebration</span>
+            <h3 class="ritual-title">Lagan, Ring Ceremony &amp; Sangeet</h3>
+            <span class="ritual-subtitle">The formal beginning, lunch, and afternoon of music &amp; dance</span>
           </div>
         </div>
         <div class="ritual-meta-row">
-          <p class="ritual-date">26 January 2027</p>
-          <a class="ritual-venue-pill" href="https://www.google.com/maps/search/?api=1&query=Casa%20Royale%20Banquet%20New%20Delhi%20India" target="_blank" rel="noopener">Casa Royale · New Delhi</a>
+          <p class="ritual-date">Tuesday, 26 January 2027</p>
+          <a class="ritual-venue-pill" href="https://www.google.com/maps/search/?api=1&query=Casa%20Royal%20C-102%20Mayapuri%20Industrial%20Area%20Phase%20II%20New%20Delhi%20110064" target="_blank" rel="noopener">Casa Royal · Mayapuri Phase II</a>
         </div>
         <div class="ritual-copy-block">
-          <strong>What happens</strong>
-          <p class="ritual-copy">The evening begins with the engagement ceremony, which marks the formal beginning of the couple's journey together. After that, the celebration opens into the sangeet: music, dancing, family performances, speeches, and a lot of energy in one room.</p>
+          <strong>Schedule</strong>
+          <div class="ritual-schedule-list">
+            <div class="ritual-schedule-item"><span>Lagan Ceremony</span><span class="ritual-schedule-time">10:30 AM</span></div>
+            <div class="ritual-schedule-item"><span>Ring Ceremony</span><span class="ritual-schedule-time">11:30 AM</span></div>
+            <div class="ritual-schedule-item"><span>Lunch</span><span class="ritual-schedule-time">1:30 PM</span></div>
+            <div class="ritual-schedule-item"><span>Sangeet</span><span class="ritual-schedule-time">2:00 PM</span></div>
+          </div>
         </div>
         <div class="ritual-copy-block">
-          <strong>Why it matters</strong>
-          <p class="ritual-copy">This event is about both commitment and joy. The engagement honors the coming together of two families, and the sangeet celebrates that union in the most lively, expressive way possible.</p>
-        </div>
-        <div class="ritual-copy-block">
-          <strong>What to wear</strong>
-          <p class="ritual-copy">Festive outfits that feel easy to move in are perfect here. If you are unsure, just aim for celebratory and comfortable.</p>
+          <strong>Venue</strong>
+          <p class="ritual-copy">Casa Royal, C-102, Mayapuri Road, Mayapuri Industrial Area Phase II, New Delhi - 110064</p>
         </div>
       </article>
 
@@ -1670,54 +1812,29 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
             </svg>
           </div>
           <div>
-            <h3 class="ritual-title">Mehendi</h3>
-            <span class="ritual-subtitle">Henna, color, and the easy joy of gathering together</span>
+            <h3 class="ritual-title">Chaak-Bhaat &amp; Mehendi</h3>
+            <span class="ritual-subtitle">Traditional rituals, henna, and dinner at our residence</span>
           </div>
         </div>
-        <p class="ritual-date">29 January 2027</p>
-        <div class="ritual-copy-block">
-          <strong>What happens</strong>
-          <p class="ritual-copy">Henna designs are applied in a festive setting with music, conversation, snacks, and time to settle into the wedding week. It is usually one of the most relaxed and social events, with plenty of chances to mingle.</p>
+        <div class="ritual-meta-row">
+          <p class="ritual-date">Friday, 29 January 2027</p>
+          <a class="ritual-venue-pill" href="https://www.google.com/maps/search/?api=1&query=Yashoda%20Apartment%20Shri%20Balaji%20Kunj%20Society%20Chattarpur%20New%20Delhi%20110074" target="_blank" rel="noopener">Residence · Chattarpur</a>
         </div>
         <div class="ritual-copy-block">
-          <strong>Why it matters</strong>
-          <p class="ritual-copy">Mehendi is associated with happiness, beauty, and good fortune. It carries a celebratory feeling, but it also gently marks the transition into the wedding ceremonies ahead.</p>
+          <strong>Schedule</strong>
+          <div class="ritual-schedule-list">
+            <div class="ritual-schedule-item"><span>Chaak-Bhaat</span><span class="ritual-schedule-time">12:30 PM</span></div>
+            <div class="ritual-schedule-item"><span>Mehendi</span><span class="ritual-schedule-time">4:00 PM</span></div>
+            <div class="ritual-schedule-item"><span>Dinner</span><span class="ritual-schedule-time">7:00 PM</span></div>
+          </div>
         </div>
         <div class="ritual-copy-block">
-          <strong>What to wear</strong>
-          <p class="ritual-copy">Colorful, relaxed festive clothing works beautifully. Choose something comfortable enough to sit, mingle, and maybe get a little henna on.</p>
+          <strong>Venue</strong>
+          <p class="ritual-copy">At our residence: D2, 3rd Floor, Yashoda Apartment, Shri Balaji Kunj Society, Chattarpur, New Delhi - 110074</p>
         </div>
       </article>
 
-      <article class="ritual-card reveal">
-        <div class="ritual-head">
-          <div class="ritual-icon" aria-hidden="true">
-            <svg viewBox="0 0 30 30" fill="none">
-              <circle cx="15" cy="15" r="8.8" fill="rgba(255,216,106,.88)" stroke="currentColor" stroke-width="1.1"/>
-              <path d="M6 23 C11 19 19 19 24 23" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div>
-            <h3 class="ritual-title">Haldi</h3>
-            <span class="ritual-subtitle">A bright, playful ceremony centered on blessing and care</span>
-          </div>
-        </div>
-        <p class="ritual-date">30 January 2027</p>
-        <div class="ritual-copy-block">
-          <strong>What happens</strong>
-          <p class="ritual-copy">During haldi, a turmeric paste is applied by close family and friends in a ceremony that is often joyful, affectionate, and a little messy in the best way. There is usually lots of laughter, teasing, and warm family energy.</p>
-        </div>
-        <div class="ritual-copy-block">
-          <strong>Why it matters</strong>
-          <p class="ritual-copy">Turmeric is tied to purification, blessing, and prosperity. The ritual is meant to prepare the couple for marriage while surrounding them with love, good wishes, and community.</p>
-        </div>
-        <div class="ritual-copy-block">
-          <strong>What to wear</strong>
-          <p class="ritual-copy">Light, easy clothing in yellow or soft tones is ideal. It is best to wear something you would not mind getting a little messy.</p>
-        </div>
-      </article>
-
-      <article class="ritual-card reveal">
+      <article class="ritual-card is-featured reveal">
         <div class="ritual-head">
           <div class="ritual-icon" aria-hidden="true">
             <svg viewBox="0 0 30 30" fill="none">
@@ -1727,32 +1844,25 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
             </svg>
           </div>
           <div>
-            <h3 class="ritual-title">Wedding Ceremony</h3>
-            <span class="ritual-subtitle">The sacred heart of the celebrations</span>
+            <h3 class="ritual-title">The Wedding Ceremony</h3>
+            <span class="ritual-subtitle">Chooda Ceremony, Baraat, and Wedding Dinner</span>
           </div>
         </div>
         <div class="ritual-meta-row">
-          <p class="ritual-date">31 January 2027</p>
-          <a class="ritual-venue-pill" href="https://www.google.com/maps/search/?api=1&query=Alllure%20by%20Raakesh%20Farms%20Chattarpur%20New%20Delhi%20India" target="_blank" rel="noopener">Allure Rakesh Farms · Chattarpur, New Delhi</a>
+          <p class="ritual-date">Sunday, 31 January 2027</p>
+          <a class="ritual-venue-pill" href="https://www.google.com/maps/search/?api=1&query=Allure%20Raakesh%20Farms%20Main%20Chattarpur%20Road%20Satbadi%20New%20Delhi%20110074" target="_blank" rel="noopener">Allure Raakesh Farms · Chattarpur, New Delhi</a>
         </div>
         <div class="ritual-copy-block">
           <strong>Schedule</strong>
-          <div class="ritual-schedule-list">
-            <div class="ritual-schedule-item"><span>Ghurchari</span><span class="ritual-schedule-time">4:00 PM</span></div>
-            <div class="ritual-schedule-item"><span>Pheras</span><span class="ritual-schedule-time">7:00 PM</span></div>
+          <div class="ritual-schedule-list is-horizontal">
+            <div class="ritual-schedule-item"><span>Chooda Ceremony</span><span class="ritual-schedule-time">3:00 PM</span></div>
+            <div class="ritual-schedule-item"><span>Baraat</span><span class="ritual-schedule-time">4:00 PM</span></div>
+            <div class="ritual-schedule-item"><span>Dinner</span><span class="ritual-schedule-time">6:00 PM</span></div>
           </div>
         </div>
         <div class="ritual-copy-block">
-          <strong>What happens</strong>
-          <p class="ritual-copy">The ceremony includes sacred rituals, prayers, vows, and symbolic moments that formally mark the marriage itself. It is often guided by family tradition and can include several meaningful steps that unfold over the course of the ceremony.</p>
-        </div>
-        <div class="ritual-copy-block">
-          <strong>Why it matters</strong>
-          <p class="ritual-copy">This is the most symbolic part of the week. It is about commitment, blessing, and the spiritual meaning of marriage, all held in the presence of family and community.</p>
-        </div>
-        <div class="ritual-copy-block">
-          <strong>What to wear</strong>
-          <p class="ritual-copy">This is the dressiest event of the week, so traditional or formal attire is a lovely choice. Elegant and comfortable is more than enough.</p>
+          <strong>Venue</strong>
+          <p class="ritual-copy">Allure Raakesh Farms, Main Chattarpur Road, Opp. Mallu Farms, Satbadi, New Delhi - 110074</p>
         </div>
       </article>
     </div>
@@ -1788,36 +1898,6 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
   </div>
 </section>
 
-<!-- ════════════════ FAQ ════════════════ -->
-<section id="faq">
-  <div class="faq-inner">
-    <div class="faq-heading reveal">
-      <p class="trip-note">Helpful notes</p>
-      <h2>Wedding FAQ</h2>
-      <p>A few quick answers about the celebrations, timings, and what to expect.</p>
-    </div>
-
-    <div class="faq-grid">
-      <details class="faq-item reveal">
-        <summary>What should I wear?</summary>
-        <p>Festive Indian or formal western attire is welcome. Bright colors, embroidery, and dressy outfits are completely at home at Indian weddings. Comfort matters too, especially for longer events.</p>
-      </details>
-      <details class="faq-item reveal">
-        <summary>What are the wedding-day timings?</summary>
-        <p>On 31 January 2027 at Allure Rakesh Farms in Chattarpur, Ghurchari begins at 4:00 PM, followed by Pheras at 7:00 PM.</p>
-      </details>
-      <details class="faq-item reveal">
-        <summary>How long are the ceremonies?</summary>
-        <p>Some rituals are short and social; the wedding ceremony itself can be longer. You can expect a mix of seated moments, family rituals, food, music, and plenty of mingling.</p>
-      </details>
-      <details class="faq-item reveal">
-        <summary>How do I reach the venues?</summary>
-        <p>Tap the venue links on the celebration cards or the Open map button at the top for Google Maps directions to Casa Royale and Allure Rakesh Farms in Chattarpur.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
 <!-- ════════════════ RSVP ════════════════ -->
 <div class="lotus-divider reveal">
   <hr/>
@@ -1837,7 +1917,7 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
 
 <section id="rsvp">
   <h2 class="reveal">Can you make it?</h2>
-  <p class="reveal">We’d love to know if you’ll be there. It means a lot to celebrate this with you.</p>
+  <p class="reveal">Mrs. Neetu &amp; Mr. Ajay Sharma and family warmly request your presence. Let us know if you can join us.</p>
 
   <form class="rsvp-form reveal" id="rsvp-wrap" action="https://formspree.io/f/xbdvwwdp" method="POST" novalidate>
     <input type="hidden" name="event" value="Akshay &amp; Amrita Wedding"/>
@@ -1878,8 +1958,8 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
 </svg>
 
 <footer>
-  <span class="footer-tagline">See you in Delhi.</span>
-  <small id="footer-event-details">Akshay &amp; Amrita &nbsp;·&nbsp; 31 January 2027 &nbsp;·&nbsp; Allure Rakesh Farms, Chattarpur, New Delhi</small>
+  <span class="footer-tagline">See you in Delhi &nbsp;·&nbsp; #akshrita</span>
+  <small id="footer-event-details">Akshay weds Amrita &nbsp;·&nbsp; 31 January 2027 &nbsp;·&nbsp; Allure Raakesh Farms, Chattarpur, New Delhi</small>
 </footer>
 
 </div><!-- /page -->
@@ -1928,7 +2008,7 @@ function setActiveNavLink(hash){
   });
 }
 function getActiveSectionHash(){
-  const sectionHashes=['#about-wedding-intro','#rsvp'];
+  const sectionHashes=['#about-wedding-intro','#traditions-events','#rsvp'];
   const activationLine=Math.min(window.innerHeight*.45,getAnchorOffset()+180);
   let activeHash='';
   sectionHashes.forEach(hash=>{
@@ -2050,14 +2130,14 @@ window.addEventListener('hashchange',()=>syncHashScroll(window.location.hash));
 // ── Event details used by venue text, map link, countdown, and calendar.
 // Display location appears on the page; calendarLocation/mapQuery power the invite and map.
 const eventDetails={
-  title:'Akshay & Amrita Wedding',
-  location:'Allure Rakesh Farms · Chattarpur, New Delhi',
-  calendarLocation:'Alllure by Raakesh Farms, Chattarpur Mandir Road, Satbari, New Delhi, India',
+  title:'Akshay weds Amrita',
+  location:'Allure Raakesh Farms · Chattarpur, New Delhi',
+  calendarLocation:'Allure Raakesh Farms, Main Chattarpur Road, Opp. Mallu Farms, Satbadi, New Delhi - 110074',
   shortLocation:'Delhi',
-  mapQuery:'Alllure by Raakesh Farms Chattarpur New Delhi India',
-  start:new Date('2027-01-31T16:00:00+05:30'),
+  mapQuery:'Allure Raakesh Farms Main Chattarpur Road Satbadi New Delhi 110074',
+  start:new Date('2027-01-31T15:00:00+05:30'),
   end:new Date('2027-02-01T00:00:00+05:30'),
-  description:"You're invited to celebrate Akshay and Amrita's wedding at Allure Rakesh Farms, Chattarpur, New Delhi. Ghurchari at 4:00 PM, followed by Pheras at 7:00 PM."
+  description:"Mrs. Neetu & Mr. Ajay Sharma cordially invite you to celebrate the wedding of Akshay & Amrita at Allure Raakesh Farms, Main Chattarpur Road, Satbadi, New Delhi. Chooda Ceremony at 3:00 PM, Baraat at 4:00 PM, Dinner at 6:00 PM."
 };
 
 const heroLocation=document.getElementById('wedding-location');
@@ -2067,7 +2147,7 @@ const mapButton=document.getElementById('map-btn');
 if(mapButton)mapButton.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(eventDetails.mapQuery);
 
 const footerEventDetails=document.getElementById('footer-event-details');
-if(footerEventDetails)footerEventDetails.textContent='Akshay & Amrita · 31 January 2027 · '+eventDetails.location;
+if(footerEventDetails)footerEventDetails.textContent='Akshay weds Amrita · 31 January 2027 · '+eventDetails.location;
 
 function setStatus(message){
   const status=document.getElementById('action-status');
@@ -2129,7 +2209,7 @@ const obs=new IntersectionObserver(es=>es.forEach(e=>{
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 
 const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const staggerGroups=['.timeline','.ritual-grid','.faq-grid'];
+const staggerGroups=['.timeline','.ritual-grid'];
 staggerGroups.forEach(selector=>{
   document.querySelectorAll(selector).forEach(group=>{
     [...group.children]
