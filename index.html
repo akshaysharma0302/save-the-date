@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="description" content="Wedding invitation from Mrs. Neetu & Mr. Ajay Sharma for Akshay weds Amrita on Sunday, 31 January 2027 at Allure Raakesh Farms, Chattarpur, New Delhi."/>
 <meta property="og:title" content="Akshay weds Amrita — Wedding Invitation"/>
-<meta property="og:description" content="Sunday, 31 January 2027 · Allure Raakesh Farms, Chattarpur, New Delhi · 3:00 PM Ghurchadi · 4:00 PM Baraat · 6:00 PM Dinner"/>
+<meta property="og:description" content="Sunday, 31 January 2027 · Allure Raakesh Farms, Chattarpur, New Delhi · 3:00 PM Ghurchadi · 4:00 PM Baraat · 7:00 PM Dinner · 7:30 PM Pheras"/>
 <meta property="og:type" content="website"/>
 <meta name="theme-color" content="#f8efe9"/>
 <title>Akshay weds Amrita — Wedding Invitation · 31 January 2027</title>
@@ -587,7 +587,7 @@ body.is-ready .hero-animate{
   grid-column:1/-1;
 }
 .ritual-card.is-featured .ritual-schedule-list.is-horizontal{
-  grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;
+  grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;
 }
 .ritual-card.is-featured .ritual-schedule-list.is-horizontal .ritual-schedule-item{
   flex-direction:column;align-items:flex-start;gap:.18rem;
@@ -595,6 +595,9 @@ body.is-ready .hero-animate{
   border:1px solid rgba(199,154,99,.18);background:rgba(255,253,250,.85);
 }
 @media(max-width:700px){
+  .ritual-card.is-featured .ritual-schedule-list.is-horizontal{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:440px){
   .ritual-card.is-featured .ritual-schedule-list.is-horizontal{grid-template-columns:1fr}
 }
 .ritual-card::after{
@@ -1846,7 +1849,7 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
           </div>
           <div>
             <h3 class="ritual-title">The Wedding Ceremony</h3>
-            <span class="ritual-subtitle">Ghurchadi, Baraat, and Wedding Dinner</span>
+            <span class="ritual-subtitle">Ghurchadi, Baraat, Dinner, and Pheras</span>
           </div>
         </div>
         <div class="ritual-meta-row">
@@ -1858,7 +1861,8 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
           <div class="ritual-schedule-list is-horizontal">
             <div class="ritual-schedule-item"><span>Ghurchadi</span><span class="ritual-schedule-time">3:00 PM</span></div>
             <div class="ritual-schedule-item"><span>Baraat</span><span class="ritual-schedule-time">4:00 PM</span></div>
-            <div class="ritual-schedule-item"><span>Dinner</span><span class="ritual-schedule-time">6:00 PM</span></div>
+            <div class="ritual-schedule-item"><span>Dinner</span><span class="ritual-schedule-time">7:00 PM</span></div>
+            <div class="ritual-schedule-item"><span>Pheras</span><span class="ritual-schedule-time">7:30 PM</span></div>
           </div>
         </div>
         <div class="ritual-copy-block">
@@ -2098,7 +2102,7 @@ const eventDetails={
   mapQuery:'Allure Raakesh Farms Main Chattarpur Road Satbadi New Delhi 110074',
   start:new Date('2027-01-31T15:00:00+05:30'),
   end:new Date('2027-02-01T00:00:00+05:30'),
-  description:"Mrs. Neetu & Mr. Ajay Sharma cordially invite you to celebrate the wedding of Akshay & Amrita at Allure Raakesh Farms, Main Chattarpur Road, Satbadi, New Delhi. Ghurchadi at 3:00 PM, Baraat at 4:00 PM, Dinner at 6:00 PM."
+  description:"Mrs. Neetu & Mr. Ajay Sharma cordially invite you to celebrate the wedding of Akshay & Amrita at Allure Raakesh Farms, Main Chattarpur Road, Satbadi, New Delhi. Ghurchadi at 3:00 PM, Baraat at 4:00 PM, Dinner at 7:00 PM, Pheras at 7:30 PM."
 };
 
 const heroLocation=document.getElementById('wedding-location');
