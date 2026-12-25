@@ -1336,7 +1336,6 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
     <nav class="nav-links" id="site-nav-links" aria-label="Main navigation">
       <a class="nav-link" href="#about-wedding-intro">Invitation</a>
       <a class="nav-link" href="#traditions-events">Programme</a>
-      <a class="nav-link" href="#rsvp">RSVP</a>
     </nav>
   </div>
 </header>
@@ -1631,7 +1630,6 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
   <div class="hero-actions hero-animate" style="--hero-delay:.7s" aria-label="Wedding actions">
     <button class="action-btn primary" id="calendar-btn" type="button">Add to calendar</button>
     <a class="action-btn" id="map-btn" href="https://www.google.com/maps/search/?api=1&query=Allure%20Raakesh%20Farms%20Main%20Chattarpur%20Road%20Satbadi%20New%20Delhi%20110074" target="_blank" rel="noopener">Open map</a>
-    <a class="action-btn" href="#rsvp">RSVP</a>
   </div>
   <p class="action-status" id="action-status" role="status" aria-live="polite"></p>
 
@@ -1760,8 +1758,7 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
           </div>
         </div>
         <div class="guide-actions">
-          <a class="guide-action primary" href="#rsvp">Confirm Your Attendance</a>
-          <a class="guide-action" href="#traditions-events">View Programme</a>
+          <a class="guide-action primary" href="#traditions-events">View Programme</a>
         </div>
       </div>
     </div>
@@ -1902,48 +1899,6 @@ footer small{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color
   </div>
 </section>
 
-<!-- ════════════════ RSVP ════════════════ -->
-<div class="lotus-divider reveal">
-  <hr/>
-  <svg width="48" height="44" viewBox="0 0 48 44" aria-hidden="true">
-    <g fill="none" stroke="#D4A017" stroke-width=".8">
-      <ellipse cx="24" cy="22" rx="5" ry="12"/>
-      <ellipse cx="24" cy="22" rx="5" ry="12" transform="rotate(60,24,22)"/>
-      <ellipse cx="24" cy="22" rx="5" ry="12" transform="rotate(120,24,22)"/>
-      <ellipse cx="24" cy="22" rx="5" ry="12" transform="rotate(180,24,22)"/>
-      <ellipse cx="24" cy="22" rx="5" ry="12" transform="rotate(240,24,22)"/>
-      <ellipse cx="24" cy="22" rx="5" ry="12" transform="rotate(300,24,22)"/>
-    </g>
-    <circle cx="24" cy="22" r="3.5" fill="#D4A017" opacity=".6"/>
-  </svg>
-  <hr/>
-</div>
-
-<section id="rsvp">
-  <h2 class="reveal">Can you make it?</h2>
-  <p class="reveal">Mrs. Neetu &amp; Mr. Ajay Sharma and family warmly request your presence. Let us know if you can join us.</p>
-
-  <form class="rsvp-form reveal" id="rsvp-wrap" action="https://formspree.io/f/xbdvwwdp" method="POST" novalidate>
-    <input type="hidden" name="event" value="Akshay &amp; Amrita Wedding"/>
-    <input type="hidden" name="attending" value="yes"/>
-    <input type="hidden" id="rsvp-total-guests" name="total_guests" value="1"/>
-    <input type="hidden" id="rsvp-submitted-at" name="submitted_at"/>
-    <input type="hidden" name="_subject" value="New wedding RSVP"/>
-    <input type="text" id="rsvp-name" name="name" placeholder="Your name" autocomplete="name" required/>
-    <input type="email" id="rsvp-email" name="email" placeholder="Your email" autocomplete="email" required/>
-    <input type="tel" id="rsvp-phone" name="phone" placeholder="Phone number" autocomplete="tel" required/>
-    <select id="rsvp-guests" name="additional_guests" aria-label="Additional guests">
-      <option value="0">Just me</option>
-      <option value="1">Me + 1 guest</option>
-    </select>
-    <input type="text" id="rsvp-guest-name" name="guest_name" placeholder="+1 guest name" autocomplete="off" hidden/>
-    <p class="form-message" id="rsvp-message" role="status" aria-live="polite"></p>
-    <button class="rsvp-btn" type="submit">I’ll be there &nbsp;✦</button>
-  </form>
-  <p class="rsvp-confirm" id="rsvp-done"></p>
-  <button class="rsvp-secondary" id="rsvp-edit" type="button">Edit response</button>
-</section>
-
 <!-- ════════════════ FOOTER ════════════════ -->
 <!-- bottom garland -->
 <svg viewBox="0 0 1200 60" preserveAspectRatio="none" style="width:100%;height:50px;display:block" aria-hidden="true">
@@ -2014,7 +1969,7 @@ function setActiveNavLink(hash){
   });
 }
 function getActiveSectionHash(){
-  const sectionHashes=['#about-wedding-intro','#traditions-events','#rsvp'];
+  const sectionHashes=['#about-wedding-intro','#traditions-events'];
   const activationLine=Math.min(window.innerHeight*.45,getAnchorOffset()+180);
   let activeHash='';
   sectionHashes.forEach(hash=>{
@@ -2235,116 +2190,6 @@ if(!reduceMotion){
   updateHeroMotion();
   window.addEventListener('scroll',updateHeroMotion,{passive:true});
 }
-
-// ── RSVP
-const rsvpForm=document.getElementById('rsvp-wrap');
-const rsvpName=document.getElementById('rsvp-name');
-const rsvpEmail=document.getElementById('rsvp-email');
-const rsvpPhone=document.getElementById('rsvp-phone');
-const rsvpGuests=document.getElementById('rsvp-guests');
-const rsvpGuestName=document.getElementById('rsvp-guest-name');
-const rsvpTotalGuests=document.getElementById('rsvp-total-guests');
-const rsvpSubmittedAt=document.getElementById('rsvp-submitted-at');
-const rsvpMessage=document.getElementById('rsvp-message');
-const rsvpDone=document.getElementById('rsvp-done');
-const rsvpEdit=document.getElementById('rsvp-edit');
-const rsvpSubmit=rsvpForm.querySelector('button[type="submit"]');
-const RSVP_FORM_ENDPOINT=rsvpForm.action;
-
-function showSavedRSVP(saved){
-  rsvpForm.style.display='none';
-  rsvpDone.textContent='Thank you, '+saved.name+'! We\u2019re so happy you can make it. See you in '+eventDetails.shortLocation+'.';
-  rsvpDone.classList.add('show');
-  rsvpEdit.classList.add('show');
-}
-
-function updateGuestField(){
-  const hasPlusOne=rsvpGuests.value==='1';
-  rsvpGuestName.hidden=!hasPlusOne;
-  if(!hasPlusOne)rsvpGuestName.value='';
-  rsvpTotalGuests.value=String(1+Number(rsvpGuests.value||0));
-}
-
-function resetRSVPForm(){
-  rsvpForm.reset();
-  rsvpTotalGuests.value='1';
-  rsvpSubmittedAt.value='';
-  rsvpMessage.textContent='';
-  rsvpDone.textContent='';
-  rsvpDone.classList.remove('show');
-  rsvpEdit.classList.remove('show');
-  rsvpForm.style.display='flex';
-  rsvpSubmit.disabled=false;
-  updateGuestField();
-}
-
-try{
-  localStorage.removeItem('akshay-amrita-rsvp');
-}catch(err){
-  // Ignore browsers that block localStorage.
-}
-
-window.addEventListener('pageshow',resetRSVPForm);
-resetRSVPForm();
-
-rsvpForm.addEventListener('submit',async event=>{
-  event.preventDefault();
-  const name=rsvpName.value.trim();
-  const email=rsvpEmail.value.trim();
-  const phone=rsvpPhone.value.trim();
-  const additionalGuests=Number(rsvpGuests.value||0);
-  const guestName=rsvpGuestName.value.trim();
-  const phoneDigits=phone.replace(/\D/g,'');
-  const emailOk=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  if(!name){
-    rsvpMessage.textContent='Add your name so we know who to look for.';
-    rsvpName.focus();
-    return;
-  }
-  if(!emailOk){
-    rsvpMessage.textContent='That email does not look quite right.';
-    rsvpEmail.focus();
-    return;
-  }
-  if(phoneDigits.length<7){
-    rsvpMessage.textContent='Add a phone number so we can reach you if plans change.';
-    rsvpPhone.focus();
-    return;
-  }
-  const saved={
-    name,
-    email,
-    phone,
-    additionalGuests,
-    guestName,
-    totalGuests:1+additionalGuests,
-    createdAt:new Date().toISOString()
-  };
-  rsvpTotalGuests.value=String(saved.totalGuests);
-  rsvpSubmittedAt.value=saved.createdAt;
-  rsvpMessage.textContent='Sending your RSVP...';
-  rsvpSubmit.disabled=true;
-  rsvpForm.submit();
-});
-
-rsvpEdit.addEventListener('click',()=>{
-  const saved=JSON.parse(localStorage.getItem('akshay-amrita-rsvp')||'null');
-  if(saved){
-    rsvpName.value=saved.name||'';
-    rsvpEmail.value=saved.email||'';
-    rsvpPhone.value=saved.phone||'';
-    rsvpGuests.value=String(saved.additionalGuests||0);
-    rsvpGuestName.value=saved.guestName||'';
-    updateGuestField();
-  }
-  rsvpDone.classList.remove('show');
-  rsvpEdit.classList.remove('show');
-  rsvpForm.style.display='flex';
-  rsvpName.focus();
-});
-
-rsvpGuests.addEventListener('change',updateGuestField);
-updateGuestField();
 
 // ── Audio
 const au=document.getElementById('bg-audio');
