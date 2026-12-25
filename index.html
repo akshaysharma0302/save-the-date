@@ -9,6 +9,19 @@
 <meta property="og:type" content="website"/>
 <meta name="theme-color" content="#f8efe9"/>
 <title>Akshay weds Amrita — Wedding Invitation · 31 January 2027</title>
+<script>
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+(function(){
+  const nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+  const isReload=Boolean(nav&&nav.type==='reload');
+  if(isReload&&window.location.hash){
+    history.replaceState(null,'',window.location.pathname+window.location.search);
+  }
+  if(isReload||!window.location.hash){
+    window.scrollTo(0,0);
+  }
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Fraunces:opsz,wght,SOFT@9..144,300..600,35..100&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet"/>
@@ -55,7 +68,8 @@ body{
   background-size:30px 30px,30px 30px,auto,auto,auto;
   color:var(--ink);font-family:var(--fs);font-weight:300;overflow-x:hidden;
 }
-body.nav-open{overflow:hidden}
+body.nav-open,
+body.modal-open{overflow:hidden}
 
 /* ─── SITE NAV ─── */
 .site-header{
@@ -1960,6 +1974,8 @@ const siteHeader=document.getElementById('site-header');
 const navToggle=document.getElementById('nav-toggle');
 const navLinks=document.getElementById('site-nav-links');
 if('scrollRestoration' in history)history.scrollRestoration='manual';
+const navEntry=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+const isPageReload=Boolean(navEntry&&navEntry.type==='reload');
 const hashAnchorMap={
   '#traditions':'#about-wedding-intro'
 };
@@ -2020,7 +2036,6 @@ function handleHashLinkClick(event){
   if(!document.querySelector(resolvedHash))return;
   event.preventDefault();
   closeMenu();
-  history.replaceState(null,'',resolvedHash);
   scrollToHashTarget(resolvedHash);
 }
 function syncHashScroll(hash){
@@ -2035,7 +2050,11 @@ function syncHashScroll(hash){
   window.setTimeout(()=>scrollToHashTarget(resolvedHash,{behavior:'auto'}),140);
 }
 function scheduleInitialHashSync(){
-  if(!window.location.hash)return;
+  if(isPageReload||!window.location.hash){
+    window.scrollTo({top:0,behavior:'auto'});
+    setActiveNavLink('');
+    return;
+  }
   [0,160,420].forEach(delay=>{
     window.setTimeout(()=>syncHashScroll(window.location.hash),delay);
   });
@@ -2068,12 +2087,9 @@ document.addEventListener('click',handleHashLinkClick,true);
 window.addEventListener('scroll',updateActiveNavFromScroll,{passive:true});
 updateAnchorOffset();
 updateActiveNavFromScroll();
-if(document.readyState==='complete')scheduleInitialHashSync();
-else{
-  document.addEventListener('DOMContentLoaded',scheduleInitialHashSync,{once:true});
-  window.addEventListener('load',scheduleInitialHashSync,{once:true});
-  window.addEventListener('pageshow',scheduleInitialHashSync,{once:true});
-}
+scheduleInitialHashSync();
+window.addEventListener('load',scheduleInitialHashSync,{once:true});
+window.addEventListener('pageshow',scheduleInitialHashSync);
 window.addEventListener('hashchange',()=>syncHashScroll(window.location.hash));
 
 // ── Particles
@@ -2366,6 +2382,7 @@ function updateAudioModal(){
   const shouldShow=audioPromptOpen&&!on;
   audioModal.classList.toggle('show',shouldShow);
   audioModal.setAttribute('aria-hidden',shouldShow?'false':'true');
+  document.body.classList.toggle('modal-open',shouldShow);
 }
 function updateAudioButton(){
   on=isAudioPlaying();
